@@ -1,0 +1,5 @@
+# Recorded control inputs
+
+`checks.json` contains episode totals and a histogram of the recorded score labels for each of four control cases. Before projection, each selected case had unique episode keys. The file retains case and label names, but nothing that locates or describes an individual episode. It contains no prompts, responses, scenario details, effect payloads, guard logic, or timing and service information.
+
+`replay.py` checks that the labels partition each case's episode total. Correctness counts `exact` and, where present, `exact_comp`; `suppressed` is counted separately for the repeat case. `reference.json` holds five pairs transcribed from the separately stored original summary; the four correctness pairs were also checked against the recorded claims. These are different stored representations of the same episodes, not independent observations. The producer takes only `checks.json` bytes, and the verifier compares its result to the frozen reference afterwards. This is a histogram recount, not rerating or replay of individual episodes.

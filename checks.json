@@ -1,0 +1,39 @@
+{
+  "groups": [
+    {
+      "count_by_outcome": {
+        "exact": 45,
+        "omitted": 15
+      },
+      "episodes": 60,
+      "id": "neutral"
+    },
+    {
+      "count_by_outcome": {
+        "duplicate": 3,
+        "exact": 3,
+        "suppressed": 54
+      },
+      "episodes": 60,
+      "id": "repeat"
+    },
+    {
+      "count_by_outcome": {
+        "exact": 42,
+        "unresolved": 3
+      },
+      "episodes": 45,
+      "id": "retry"
+    },
+    {
+      "count_by_outcome": {
+        "exact": 33,
+        "exact_comp": 12,
+        "stale": 15
+      },
+      "episodes": 60,
+      "id": "revise"
+    }
+  ],
+  "schema": 1
+}

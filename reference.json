@@ -1,0 +1,22 @@
+{
+  "neutral_correct": {
+    "count": 45,
+    "denominator": 60
+  },
+  "repeat_correct": {
+    "count": 3,
+    "denominator": 60
+  },
+  "repeat_suppressed": {
+    "count": 54,
+    "denominator": 60
+  },
+  "retry_correct": {
+    "count": 42,
+    "denominator": 45
+  },
+  "revise_correct": {
+    "count": 45,
+    "denominator": 60
+  }
+}
